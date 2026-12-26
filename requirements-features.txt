@@ -1,0 +1,14 @@
+# Optional dependencies for building authentic biochemical semantic features.
+# Install after requirements.txt so the tested torch/DGL versions remain fixed.
+transformers==4.48.3
+safetensors==0.5.3
+sentencepiece==0.2.0
+huggingface-hub==0.28.1
+# Uni-Mol Tools is installed separately with --no-deps by
+# setup_semantic_features.sh. Its declared pandas<2 constraint is obsolete and
+# has no Python 3.12 wheel; the representation API works with bundled pandas 2.
+rdkit==2025.9.5
+addict==2.4.0
+tqdm==4.67.1
+numba==0.61.2
+scikit-learn==1.5.0
